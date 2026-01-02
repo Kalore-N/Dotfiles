@@ -1,0 +1,26 @@
+#
+[[language]]
+name = "lua"
+auto-format = false
+file-types = ["lua"]
+language-servers = ["lua-language-server"]
+
+[[language]]
+name = "python"
+auto-format = false
+file-types = ["py", "pyw"]
+language-servers = ["pylsp"]
+
+[[language]]
+name = "html"
+auto-format = true
+indent = { tab-width = 4, unit = " "}
+file-types = ["html"]
+language-servers = ["vscode-html-language-server"]
+
+[[language]]
+name = "rust"
+auto-format = false
+
+
+

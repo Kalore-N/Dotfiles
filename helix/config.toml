@@ -1,0 +1,92 @@
+theme = "material_deep_ocean"
+
+[editor]
+rulers = [130]
+scrolloff = 5
+scroll-lines = 3
+line-number = "relative"
+cursorline = true
+mouse = true
+gutters = ["line-numbers","spacer"]
+auto-completion = true
+auto-format = true
+auto-info = true
+completion-trigger-len = 3
+true-color = true
+color-modes = true
+
+[editor.statusline]
+left = ["mode", "spinner", "file-name"]
+center = ["diagnostics"]
+right = ["position", "file-line-ending", "file-encoding", "file-type"]
+separator = "|"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.lsp]
+display-messages = true
+auto-signature-help = true
+display-signature-help-docs = false
+
+[editor.cursor-shape]
+insert = "block"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+ignore = false
+git-ignore = false
+git-global = true
+git-exclude = true
+
+[editor.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'<' = '>'
+
+[editor.search]
+smart-case = true
+wrap-around = false
+
+[editor.whitespace.render]
+space = "none"
+tab = "all"
+newline = "none"
+
+[editor.whitespace.characters]
+space = "·"
+nbsp = "⍽"
+tab = "→"
+
+[editor.indent-guides]
+render = true
+character = "┆"
+skip-levels = 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
